@@ -764,7 +764,7 @@
     {
       "date": "2026-12-03",
       "price": 130.3,
-      "end_date": null
+      "end_date": "2026-12-04"
     }
   ],
   "pick:CN:000001.SZ": [
@@ -1463,6 +1463,11 @@
       "date": "2026-09-24",
       "price": 31.08,
       "end_date": "2026-12-01"
+    },
+    {
+      "date": "2026-12-04",
+      "price": 33.6,
+      "end_date": null
     }
   ],
   "avoid:UK:UU.L": [
@@ -1645,7 +1650,7 @@
     {
       "date": "2026-10-09",
       "price": 7.11,
-      "end_date": null
+      "end_date": "2026-12-04"
     }
   ],
   "pick:UK:ORIT.L": [
@@ -2256,7 +2261,7 @@
     {
       "date": "2026-12-01",
       "price": 7.8,
-      "end_date": null
+      "end_date": "2026-12-04"
     }
   ],
   "pick:US:KHC": [
