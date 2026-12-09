@@ -213,6 +213,11 @@
       "date": "2026-11-21",
       "price": 4.19,
       "end_date": "2026-11-25"
+    },
+    {
+      "date": "2026-12-09",
+      "price": 4.26,
+      "end_date": null
     }
   ],
   "pick:CN:000538.SZ": [
@@ -380,7 +385,7 @@
     {
       "date": "2026-12-01",
       "price": 32.45,
-      "end_date": null
+      "end_date": "2026-12-09"
     }
   ],
   "avoid:US:NNN": [
@@ -587,7 +592,7 @@
     {
       "date": "2026-11-24",
       "price": 80.51,
-      "end_date": null
+      "end_date": "2026-12-09"
     }
   ],
   "avoid:US:WELL": [
@@ -2780,7 +2785,7 @@
     {
       "date": "2026-11-14",
       "price": 7.79,
-      "end_date": null
+      "end_date": "2026-12-09"
     }
   ],
   "pick:HK:1093.HK": [
@@ -2872,6 +2877,11 @@
       "date": "2026-11-11",
       "price": 110.46,
       "end_date": "2026-11-14"
+    },
+    {
+      "date": "2026-12-09",
+      "price": 107.67,
+      "end_date": null
     }
   ],
   "pick:US:FIS": [
@@ -2902,7 +2912,7 @@
     {
       "date": "2026-11-17",
       "price": 21.6,
-      "end_date": null
+      "end_date": "2026-12-09"
     }
   ],
   "pick:CN:600989.SS": [
