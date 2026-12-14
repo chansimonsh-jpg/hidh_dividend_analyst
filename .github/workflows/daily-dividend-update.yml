@@ -91,6 +91,8 @@ jobs:
           for f in CNAME about.html privacy.html articles.html ads.txt sitemap.xml robots.txt icon.png; do
             [ -f "$f" ] && cp "$f" _pages_site/
           done
+          # 拆文章做獨立頁面、articles.html 變目錄頁、重新生成 sitemap.xml（覆蓋上面複製嘅舊版）
+          python build_seo_pages.py --src articles.html --out _pages_site
           echo "stage_dir=_pages_site" >> "$GITHUB_OUTPUT"
 
       - name: Upload Pages artifact

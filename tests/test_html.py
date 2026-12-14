@@ -399,3 +399,63 @@ class TestArticlesHtml:
         for wf in ["daily-html-deploy.yml", "daily-dividend-update.yml"]:
             wf_src = _read(f".github/workflows/{wf}")
             assert "articles.html" in wf_src, f"{wf} does not deploy articles.html"
+
+
+# ══════════════════════════════════════════════════════════════════════════
+# 5. build_seo_pages.py — 獨立文章頁、目錄頁、sitemap
+# ══════════════════════════════════════════════════════════════════════════
+
+class TestBuildSeoPages:
+    @staticmethod
+    def _module():
+        spec = importlib.util.spec_from_file_location(
+            "build_seo_pages", os.path.join(ROOT, "build_seo_pages.py"))
+        mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(mod)
+        return mod
+
+    def _build(self, tmp_path, monkeypatch):
+        mod = self._module()
+        (tmp_path / "us_market_info.html").write_text("x", encoding="utf-8")
+        monkeypatch.chdir(ROOT)
+        monkeypatch.setattr(sys, "argv", ["build_seo_pages.py", "--src", "articles.html",
+                                          "--out", str(tmp_path)])
+        mod.main()
+        return mod
+
+    def test_generates_page_per_article_per_language(self, tmp_path, monkeypatch):
+        mod = self._build(tmp_path, monkeypatch)
+        for lang in mod.LANGS:
+            for slug in mod.SLUGS:
+                assert (tmp_path / "articles" / lang / f"{slug}.html").exists(), f"{lang}/{slug} missing"
+
+    def test_article_page_seo_tags(self, tmp_path, monkeypatch):
+        self._build(tmp_path, monkeypatch)
+        page = (tmp_path / "articles" / "en" / "dividend-tax-guide.html").read_text(encoding="utf-8")
+        assert '<html lang="en">' in page
+        assert '<link rel="canonical" href="https://prosynchk.com/articles/en/dividend-tax-guide.html">' in page
+        for hl in ["zh-HK", "zh-CN", "en", "x-default"]:
+            assert f'hreflang="{hl}"' in page
+        assert '<meta name="description" content="' in page
+        assert '"@type":"Article"' in page
+        assert "adsbygoogle.js?client=ca-pub-9533474113956980" in page
+        assert '<h1 class="art-title">' in page
+
+    def test_index_links_to_pages_without_full_text(self, tmp_path, monkeypatch):
+        self._build(tmp_path, monkeypatch)
+        index = (tmp_path / "articles.html").read_text(encoding="utf-8")
+        assert 'class="article"' not in index
+        assert 'href="/articles/zh-hk/dividend-yield-trap.html"' in index
+        assert 'href="/articles/en/when-to-sell-dividend-stocks.html"' in index
+        assert 'href="#hk-art' not in index
+
+    def test_sitemap_lists_article_pages(self, tmp_path, monkeypatch):
+        self._build(tmp_path, monkeypatch)
+        sitemap = (tmp_path / "sitemap.xml").read_text(encoding="utf-8")
+        assert sitemap.count("<loc>") == 1 + 1 + 1 + 30  # 主頁 + us 市場頁 + 目錄 + 30 篇
+        assert "https://prosynchk.com/articles/zh-cn/us-reits-guide.html" in sitemap
+
+    def test_workflows_run_seo_builder(self):
+        for wf in ["daily-html-deploy.yml", "daily-dividend-update.yml"]:
+            wf_src = _read(f".github/workflows/{wf}")
+            assert "python build_seo_pages.py" in wf_src, f"{wf} does not run build_seo_pages.py"
