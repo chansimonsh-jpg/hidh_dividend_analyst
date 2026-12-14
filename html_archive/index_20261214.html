@@ -22,7 +22,8 @@ a{color:#1D9E75;text-decoration:none}a:hover{text-decoration:underline}
 .header{background:#fff;border-bottom:1px solid #e5e5e5;padding:0 1.5rem}
 .header-inner{max-width:960px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:60px}
 .logo{font-size:18px;font-weight:600;color:#1D9E75}.logo span{color:#333}
-.nav{display:flex;gap:1.5rem;font-size:14px}.nav a{color:#555}.nav a:hover{color:#1D9E75;text-decoration:none}
+.nav{display:flex;gap:1.5rem;font-size:14px}.nav a{color:#555;white-space:nowrap}.nav a:hover{color:#1D9E75;text-decoration:none}
+@media(max-width:640px){.header-inner{flex-wrap:wrap;height:auto;padding:.6rem 0 .4rem;row-gap:.3rem}.nav{width:100%;overflow-x:auto;gap:1.1rem;font-size:13px;scrollbar-width:none;-webkit-overflow-scrolling:touch}.nav::-webkit-scrollbar{display:none}}
 .hero{background:#fff;border-bottom:1px solid #e5e5e5;padding:2.5rem 1.5rem}
 .hero-inner{max-width:960px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
 .hero-tag{font-size:11px;font-weight:600;color:#1D9E75;text-transform:uppercase;letter-spacing:.1em;margin-bottom:.5rem}
