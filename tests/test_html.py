@@ -362,13 +362,13 @@ class TestArticlesHtml:
         for sec_id in ["sec-zh-hk", "sec-zh-cn", "sec-en"]:
             assert f'id="{sec_id}"' in self.src, f"Missing content section id={sec_id}"
 
-    def test_has_ten_articles_per_language(self):
-        """Each language section must have 10 article anchors."""
-        for i in range(1, 11):
+    def test_has_all_articles_per_language(self):
+        """Each language section must have 13 article anchors."""
+        for i in range(1, 14):
             assert f'id="hk-art{i}-zh-hk"' in self.src, f"zh-hk article {i} anchor missing"
-        for i in range(1, 11):
+        for i in range(1, 14):
             assert f'id="cn-art{i}"' in self.src, f"zh-cn article {i} anchor missing"
-        for i in range(1, 11):
+        for i in range(1, 14):
             assert f'id="en-art{i}"' in self.src, f"en article {i} anchor missing"
 
     def test_lang_buttons_use_setlang(self):
@@ -452,7 +452,7 @@ class TestBuildSeoPages:
     def test_sitemap_lists_article_pages(self, tmp_path, monkeypatch):
         self._build(tmp_path, monkeypatch)
         sitemap = (tmp_path / "sitemap.xml").read_text(encoding="utf-8")
-        assert sitemap.count("<loc>") == 1 + 1 + 1 + 30  # 主頁 + us 市場頁 + 目錄 + 30 篇
+        assert sitemap.count("<loc>") == 1 + 1 + 1 + 39  # 主頁 + us 市場頁 + 目錄 + 39 篇
         assert "https://prosynchk.com/articles/zh-cn/us-reits-guide.html" in sitemap
 
     def test_workflows_run_seo_builder(self):

@@ -48,6 +48,7 @@ a{color:#1D9E75;text-decoration:none}a:hover{text-decoration:underline}
 .data-table th{background:#f0fdf4;color:#166534;font-weight:600;padding:.5rem .75rem;text-align:left;border:1px solid #d1fae5}
 .data-table td{padding:.5rem .75rem;border:1px solid #e5e5e5;color:#555}
 .data-table tr:nth-child(even) td{background:#fafafa}
+@media(max-width:640px){.data-table{display:block;overflow-x:auto}.data-table th,.data-table td{padding:.45rem .5rem}}
 .divider{border:none;border-top:1px solid #e5e5e5;margin:2rem 0}
 .back-top{display:inline-block;font-size:12px;color:#aaa;margin-top:.5rem}
 .back-top:hover{color:#1D9E75}
@@ -136,6 +137,9 @@ a{color:#1D9E75;text-decoration:none}a:hover{text-decoration:underline}
       <div class="ac-title">幾時應該賣出收息股？4個出場訊號</div>
       <div class="ac-desc">知道買，更要知道賣。掌握這4個訊號，及時識別基本面惡化的持股。</div>
     </a>
+    <a href="#hk-art11-zh-hk" class="article-card"><div class="ac-num">文章十一</div><div class="ac-title">持有收息股20年賺幾多？美股實例</div><div class="ac-desc">麥當勞、可口可樂、強生等6隻美股，用真實股價與派息計算20年複利回報。</div></a>
+    <a href="#hk-art12-zh-hk" class="article-card"><div class="ac-num">文章十二</div><div class="ac-title">港股收息20年實測：5隻藍籌股</div><div class="ac-desc">HK$100,000買入中電、電能、港鐵等藍籌，持有20年後變成多少？</div></a>
+    <a href="#hk-art13-zh-hk" class="article-card"><div class="ac-num">文章十三</div><div class="ac-title">早10年開始投資差多遠？</div><div class="ac-desc">只供款10年，竟然勝過供款30年？用每月HK$5,000拆解時間的價值。</div></a>
   </div>
 
   <hr class="divider">
@@ -383,12 +387,13 @@ a{color:#1D9E75;text-decoration:none}a:hover{text-decoration:underline}
     <h3>數字說明一切：$100萬，8%年總回報</h3>
     <p>假設你持有一個年總回報8%的股息組合（5%股息率 + 3%資本增值）：</p>
     <table class="data-table">
-      <tr><th>年期</th><th>不再投資（每年提取股息）</th><th>DRIP再投資</th><th>差距</th></tr>
-      <tr><td>10年</td><td>約$134萬</td><td>約$216萬</td><td>+$82萬</td></tr>
-      <tr><td>20年</td><td>約$181萬</td><td>約$466萬</td><td>+$285萬</td></tr>
-      <tr><td>30年</td><td>約$243萬</td><td>約$1,006萬</td><td>+$763萬</td></tr>
+      <tr><th>年期</th><th>不再投資：組合市值</th><th>不再投資：累計已收股息</th><th>不再投資：合計</th><th>DRIP再投資</th><th>差距</th></tr>
+      <tr><td>10年</td><td>約$134萬</td><td>約$57萬</td><td>約$192萬</td><td>約$216萬</td><td>+$24萬</td></tr>
+      <tr><td>20年</td><td>約$181萬</td><td>約$134萬</td><td>約$315萬</td><td>約$466萬</td><td>+$151萬</td></tr>
+      <tr><td>30年</td><td>約$243萬</td><td>約$238萬</td><td>約$481萬</td><td>約$1,006萬</td><td>+$526萬</td></tr>
     </table>
-    <p>同樣的$100萬本金，30年後「不再投資」的組合市值約$243萬（加上歷年提取的股息現金流）；而「DRIP再投資」的組合則超過$1,000萬——差距超過4倍。</p>
+    <p>同樣的$100萬本金，30年後「不再投資」的組合市值約$243萬，加上歷年已收的約$238萬現金股息，合計約$481萬；而「DRIP再投資」的組合則超過$1,000萬，約為前者的2.1倍。</p>
+    <p>註：假設每年按年初市值派息5%，提取的股息以現金持有、不計利息，未計稅項及交易費用；數字經四捨五入。8%為假設回報，並非保證。</p>
     <h3>為何複利效應如此強大？</h3>
     <p>複利的本質是「以錢賺錢，再以賺來的錢賺更多錢」。每次股息再投資後，持有股份數量增加，下次派息時收到的金額亦隨之增加，如此循環形成「股息滾雪球」效應。投資年期越長，效應越顯著——30年計劃的最後10年，所產生的財富往往多過前20年的總和。</p>
     <h3>實際操作：如何執行DRIP？</h3>
@@ -463,6 +468,134 @@ a{color:#1D9E75;text-decoration:none}a:hover{text-decoration:underline}
     <a href="#" class="back-top">↑ 返回目錄</a>
   </div>
 
+  <div class="article" id="hk-art11-zh-hk">
+    <div class="ac-num">文章十一</div>
+    <h2>持有收息股20年賺幾多？6隻美股的真實複利成績</h2>
+    <p class="article-meta">複利實例 · 美國市場</p>
+    <p>複利的好處人人都聽過，但真金白銀持有一隻收息股20年，最後有多少？本文以2006年12月1日買入、持有至2026年11月30日的真實股價與派息紀錄，計算6隻知名美國收息股的結果，當中包括一個失敗例子。</p>
+    <h3>US$10,000變成多少？</h3>
+    <table class="data-table">
+      <tr><th>股票</th><th>只計股價</th><th>股價＋收取現金股息</th><th>股息再投資</th><th>年化回報</th></tr>
+      <tr><td>麥當勞（MCD）</td><td>US$66,200</td><td>US$79,600</td><td><strong>US$97,000</strong></td><td>12.0%</td></tr>
+      <tr><td>可口可樂（KO）</td><td>US$41,200</td><td>US$49,400</td><td><strong>US$62,700</strong></td><td>9.6%</td></tr>
+      <tr><td>強生（JNJ）</td><td>US$41,100</td><td>US$48,200</td><td><strong>US$61,500</strong></td><td>9.5%</td></tr>
+      <tr><td>寶潔（PG）</td><td>US$27,600</td><td>US$33,800</td><td><strong>US$41,100</strong></td><td>7.3%</td></tr>
+      <tr><td>百事（PEP）</td><td>US$22,900</td><td>US$30,300</td><td><strong>US$34,700</strong></td><td>6.4%</td></tr>
+      <tr><td>AT&amp;T（T）</td><td>US$9,000</td><td>US$16,200</td><td><strong>US$19,700</strong></td><td>3.5%</td></tr>
+      <tr><td>標普500 ETF（SPY）</td><td>US$52,300</td><td>US$56,900</td><td><strong>US$67,600</strong></td><td>10.0%</td></tr>
+    </table>
+    <p>股息已扣除香港投資者適用的30%美國預扣稅，未計佣金及匯率。「年化回報」以股息再投資計算。SPY是追蹤標普500指數的ETF，用作比較基準。AT&amp;T的計算假設2022年分拆所得的股份即時賣出並買回AT&amp;T。</p>
+    <h3>複利的實際貢獻</h3>
+    <p>以可口可樂為例，同一筆US$10,000，把股息當現金收起，20年後合共約US$49,400；把股息全部買回股票，則約US$62,700。投資者沒有多付一分錢本金，差額全部來自「股息買股票、股票再派股息」。稅後再投資亦令持股數目增加約52%。</p>
+    <h3>另一種回報：成本息率</h3>
+    <p>成本息率＝現時每股年度股息÷當年買入價。公司持續加息，早年買入的投資者收息率便會愈來愈高（以下為稅前）：</p>
+    <table class="data-table">
+      <tr><th>股票</th><th>2007年成本息率</th><th>2025年成本息率</th></tr>
+      <tr><td>麥當勞（MCD）</td><td>3.6%</td><td>17.0%</td></tr>
+      <tr><td>百事（PEP）</td><td>2.3%</td><td>9.1%</td></tr>
+      <tr><td>可口可樂（KO）</td><td>2.9%</td><td>8.8%</td></tr>
+      <tr><td>強生（JNJ）</td><td>2.5%</td><td>7.8%</td></tr>
+      <tr><td>寶潔（PG）</td><td>2.2%</td><td>6.7%</td></tr>
+    </table>
+    <p>值得留意的是，這些股票買入時息率只有約2%至4%，並不算高。長線收息的成果，主要來自股息增長，而非起步時的高息。</p>
+    <h3>失敗例子：AT&amp;T</h3>
+    <p>AT&amp;T在2007年的息率約4.2%，是6隻之中最高，看似最吸引，結果卻最差。2022年分拆媒體業務後，公司把每股年度股息由2.08美元削至1.11美元。即使股息全部再投資，US$10,000在20年後亦只有約US$19,700，年化約3.5%，遠遠落後大市。</p>
+    <h3>三個要誠實面對的事實</h3>
+    <ul>
+      <li><strong>多數未能跑贏指數。</strong>6隻股票之中，只有麥當勞的稅後再投資回報高於SPY（約US$67,600）。收息股的吸引力在於現金流，不代表回報必然更高。</li>
+      <li><strong>這些例子有「倖存者偏差」。</strong>我們今日才知道它們是贏家，2006年時並不知道。因此分散投資十分重要。</li>
+      <li><strong>過程並不平靜。</strong>期間可口可樂股價曾由高位下跌約42%，寶潔約41%。中途離場，便得不到上表的結果。</li>
+    </ul>
+    <div class="warn-box"><p>以上為歷史個案，只供教育用途，並非推薦買入任何股票。過往表現不代表將來回報。</p></div>
+    <div class="key-box"><p>長期複利的三個條件：股息能持續增長、把股息再投資，以及有足夠時間。起步息率高低，反而不是最重要。</p></div>
+    <a href="#" class="back-top">↑ 返回目錄</a>
+  </div>
+
+  <div class="article" id="hk-art12-zh-hk">
+    <div class="ac-num">文章十二</div>
+    <h2>港股收息20年實測：中電、電能、港鐵、中移動、煤氣</h2>
+    <p class="article-meta">複利實例 · 香港市場</p>
+    <p>不少香港投資者視公用股為「收息之選」。若在2006年12月1日各投入HK$100,000買入5隻藍籌股，一直持有至2026年11月30日，結果會是怎樣？以下按真實股價與派息紀錄計算。</p>
+    <h3>HK$100,000變成多少？</h3>
+    <table class="data-table">
+      <tr><th>股票</th><th>只計股價</th><th>股價＋收取現金股息</th><th>股息再投資</th><th>年化回報</th></tr>
+      <tr><td>電能實業（0006）</td><td>HK$178,000</td><td>HK$369,800</td><td><strong>HK$594,600</strong></td><td>9.3%</td></tr>
+      <tr><td>中電控股（0002）</td><td>HK$156,300</td><td>HK$267,000</td><td><strong>HK$356,500</strong></td><td>6.6%</td></tr>
+      <tr><td>港鐵公司（0066）</td><td>HK$165,500</td><td>HK$290,600</td><td><strong>HK$330,700</strong></td><td>6.2%</td></tr>
+      <tr><td>中國移動（0941）</td><td>HK$120,800</td><td>HK$233,800</td><td><strong>HK$320,200</strong></td><td>6.0%</td></tr>
+      <tr><td>香港中華煤氣（0003）</td><td>HK$147,400</td><td>HK$244,900</td><td><strong>HK$259,700</strong></td><td>4.9%</td></tr>
+    </table>
+    <p>已計入特別股息及紅股，未計佣金、印花稅及任何適用稅項。</p>
+    <h3>股息佔了回報的大部分</h3>
+    <p>只看股價，中電20年只升約56%，表現平平。但期間收到的現金股息，已相當於原本投入本金的約111%，即單靠股息已經回本。若把股息再投資，總值約HK$356,500。評價收息股時只看股價，會嚴重低估實際回報。</p>
+    <h3>表現最好：電能實業</h3>
+    <p>電能實業的股息再投資回報最高，約HK$594,600，年化約9.3%。不過，當中有重要的一次性因素：2017至2018年間，公司合共派發每股18.5港元的特別股息，相當於2006年買入價的一半左右。這類派息不能假設會重現。</p>
+    <h3>表現最弱：煤氣</h3>
+    <p>煤氣股價由高位一度回落約68%，股息再投資的年化回報只有約4.9%。再投資比收現金只多約15個百分點，因為不少股息是在股價偏高時買回股票。這說明複利並非魔法：再投資的價格同樣重要。</p>
+    <h3>成本息率的變化</h3>
+    <table class="data-table">
+      <tr><th>股票</th><th>2007年成本息率</th><th>2025年成本息率</th></tr>
+      <tr><td>電能實業（0006）</td><td>5.1%</td><td>7.8%</td></tr>
+      <tr><td>中電控股（0002）</td><td>4.9%</td><td>6.3%</td></tr>
+      <tr><td>港鐵公司（0066）</td><td>2.2%</td><td>6.8%</td></tr>
+      <tr><td>中國移動（0941）</td><td>2.7%</td><td>8.2%</td></tr>
+      <tr><td>香港中華煤氣（0003）</td><td>2.3%</td><td>7.1%</td></tr>
+    </table>
+    <p>港鐵和煤氣起步時息率只有約2%，但經過多年股息增長，成本息率已升至約7%。</p>
+    <h3>從數據學到什麼？</h3>
+    <ul>
+      <li><strong>穩定不等於高增長。</strong>5隻之中有4隻年化回報約5%至7%，屬穩健但不驚人。</li>
+      <li><strong>藍籌一樣會大跌。</strong>中移動股價由2007年高位計，最大跌幅約74%。</li>
+      <li><strong>不要只買一隻。</strong>最好與最差的結果相差超過一倍，事前很難知道哪一隻會勝出。</li>
+    </ul>
+    <div class="warn-box"><p>以上為歷史個案，只供教育用途，並非推薦買入任何股票。樣本只包括今日仍然上市的大型公司，存在倖存者偏差。過往表現不代表將來回報。</p></div>
+    <div class="key-box"><p>評估港股收息股，應看「總回報」而非股價。20年下來，股息及其再投資往往比股價升幅貢獻更大。</p></div>
+    <a href="#" class="back-top">↑ 返回目錄</a>
+  </div>
+
+  <div class="article" id="hk-art13-zh-hk">
+    <div class="ac-num">文章十三</div>
+    <h2>早10年開始投資差多遠？複利與時間的真實威力</h2>
+    <p class="article-meta">複利效應 · 理財規劃</p>
+    <p>複利最重要的材料不是本金，也不是選股眼光，而是時間。本文用每月HK$5,000的簡單例子，說明早開始與遲開始的差距有多大。</p>
+    <h3>三位投資者，同一個目標</h3>
+    <p>假設三人均每月投資HK$5,000，年回報同為7%，股息全部再投資，並在65歲結算：</p>
+    <table class="data-table">
+      <tr><th>投資者</th><th>供款期</th><th>總供款</th><th>65歲時總值</th></tr>
+      <tr><td>阿早</td><td>25至35歲，其後停止供款</td><td>HK$60萬</td><td><strong>HK$651萬</strong></td></tr>
+      <tr><td>阿遲</td><td>35至65歲</td><td>HK$180萬</td><td><strong>HK$585萬</strong></td></tr>
+      <tr><td>阿恆</td><td>25至65歲</td><td>HK$240萬</td><td><strong>HK$1,236萬</strong></td></tr>
+    </table>
+    <p>阿早只供款10年，總供款是阿遲的三分之一，最後金額反而更高。原因是他的資金多了10年時間滾存。而一直堅持的阿恆，結果約為阿遲的兩倍。</p>
+    <h3>72法則：幾多年翻一倍？</h3>
+    <p>用72除以年回報率，就可粗略估算資金翻倍所需年數：</p>
+    <table class="data-table">
+      <tr><th>年回報</th><th>翻倍所需時間</th></tr>
+      <tr><td>4%</td><td>18年</td></tr>
+      <tr><td>6%</td><td>12年</td></tr>
+      <tr><td>8%</td><td>9年</td></tr>
+    </table>
+    <h3>每月HK$5,000可以累積多少？</h3>
+    <table class="data-table">
+      <tr><th>年期</th><th>總供款</th><th>年回報4%</th><th>年回報6%</th><th>年回報8%</th></tr>
+      <tr><td>10年</td><td>HK$60萬</td><td>HK$73萬</td><td>HK$81萬</td><td>HK$90萬</td></tr>
+      <tr><td>20年</td><td>HK$120萬</td><td>HK$182萬</td><td>HK$227萬</td><td>HK$284萬</td></tr>
+      <tr><td>30年</td><td>HK$180萬</td><td>HK$343萬</td><td>HK$487萬</td><td>HK$704萬</td></tr>
+    </table>
+    <p>留意後段的加速：以8%計算，第20至30年間增加的金額，比首20年累積的總值還要多。</p>
+    <h3>會侵蝕複利的三件事</h3>
+    <ul>
+      <li><strong>費用。</strong>HK$100萬投資30年，年回報7%會變成約HK$761萬；若每年多付1%費用，只剩約HK$574萬。</li>
+      <li><strong>中途提取。</strong>取走的不只是當下的金額，還有它未來數十年的增長。</li>
+      <li><strong>通脹。</strong>以上均為名義金額，30年後的購買力會明顯較低。</li>
+    </ul>
+    <h3>遲了開始怎麼辦？</h3>
+    <p>過去的時間無法追回，但仍可提高每月供款、減低費用，以及把收到的股息再投資。不應為了追回進度而追逐超高息股票，那往往是高息陷阱。</p>
+    <div class="warn-box"><p>以上為假設情境，採用固定回報率。實際回報每年波動，亦可能出現虧損，不構成任何回報保證或投資建議。</p></div>
+    <div class="key-box"><p>開始得早，比投入得多更有效。第二好的時間，就是今日。</p></div>
+    <a href="#" class="back-top">↑ 返回目錄</a>
+  </div>
+
   <div class="broker-section">
     <div style="font-size:15px;font-weight:700;color:#166534;margin-bottom:1rem">推薦交易平台</div>
     <div class="broker-card">
@@ -502,6 +635,9 @@ a{color:#1D9E75;text-decoration:none}a:hover{text-decoration:underline}
     <a href="#cn-art8" class="article-card"><div class="ac-num">文章八</div><div class="ac-title">股息再投资的复利威力</div><div class="ac-desc">$100万30年后可以是多少？详细数字示范DRIP复利效应。</div></a>
     <a href="#cn-art9" class="article-card"><div class="ac-num">文章九</div><div class="ac-title">收息股税务全攻略：港、美、英、A股比较</div><div class="ac-desc">港股0%、英股0%、A股10%、美股30%——税后实际息率差距竟然这么大。</div></a>
     <a href="#cn-art10" class="article-card"><div class="ac-num">文章十</div><div class="ac-title">什么时候应该卖出收息股？4个出场信号</div><div class="ac-desc">知道买，更要知道卖。掌握这4个信号，及时识别基本面恶化的持股。</div></a>
+    <a href="#cn-art11" class="article-card"><div class="ac-num">文章十一</div><div class="ac-title">持有收息股20年赚多少？美股实例</div><div class="ac-desc">麦当劳、可口可乐、强生等6只美股，用真实股价与派息计算20年复利回报。</div></a>
+    <a href="#cn-art12" class="article-card"><div class="ac-num">文章十二</div><div class="ac-title">港股收息20年实测：5只蓝筹股</div><div class="ac-desc">HK$100,000买入中电、电能、港铁等蓝筹，持有20年后变成多少？</div></a>
+    <a href="#cn-art13" class="article-card"><div class="ac-num">文章十三</div><div class="ac-title">早10年开始投资差多远？</div><div class="ac-desc">只供款10年，竟然胜过供款30年？用每月HK$5,000拆解时间的价值。</div></a>
   </div>
   <hr class="divider">
   <div class="article" id="cn-art1">
@@ -666,12 +802,13 @@ a{color:#1D9E75;text-decoration:none}a:hover{text-decoration:underline}
     <h3>数字说明一切：$100万，8%年总回报</h3>
     <p>假设持有一个年总回报8%的股息组合（5%股息率 + 3%资本增值）：</p>
     <table class="data-table">
-      <tr><th>年期</th><th>不再投资（每年提取股息）</th><th>DRIP再投资</th><th>差距</th></tr>
-      <tr><td>10年</td><td>约$134万</td><td>约$216万</td><td>+$82万</td></tr>
-      <tr><td>20年</td><td>约$181万</td><td>约$466万</td><td>+$285万</td></tr>
-      <tr><td>30年</td><td>约$243万</td><td>约$1,006万</td><td>+$763万</td></tr>
+      <tr><th>年期</th><th>不再投资：组合市值</th><th>不再投资：累计已收股息</th><th>不再投资：合计</th><th>DRIP再投资</th><th>差距</th></tr>
+      <tr><td>10年</td><td>约$134万</td><td>约$57万</td><td>约$192万</td><td>约$216万</td><td>+$24万</td></tr>
+      <tr><td>20年</td><td>约$181万</td><td>约$134万</td><td>约$315万</td><td>约$466万</td><td>+$151万</td></tr>
+      <tr><td>30年</td><td>约$243万</td><td>约$238万</td><td>约$481万</td><td>约$1,006万</td><td>+$526万</td></tr>
     </table>
-    <p>同样的$100万本金，30年后「不再投资」的组合市值约$243万；而「DRIP再投资」的组合则超过$1,000万，差距超过4倍。</p>
+    <p>同样的$100万本金，30年后「不再投资」的组合市值约$243万，加上历年已收的约$238万现金股息，合计约$481万；而「DRIP再投资」的组合则超过$1,000万，约为前者的2.1倍。</p>
+    <p>注：假设每年按年初市值派息5%，提取的股息以现金持有、不计利息，未计税项及交易费用；数字经四舍五入。8%为假设回报，并非保证。</p>
     <h3>实际操作</h3>
     <ol>
       <li><strong>自动DRIP：</strong>部分券商（如Interactive Brokers）提供自动股息再投资服务，收到股息后自动购入同一股票，低佣或免佣。</li>
@@ -732,6 +869,134 @@ a{color:#1D9E75;text-decoration:none}a:hover{text-decoration:underline}
     <a href="#" class="back-top">↑ 返回目录</a>
   </div>
 
+  <div class="article" id="cn-art11">
+    <div class="ac-num">文章十一</div>
+    <h2>持有收息股20年赚多少？6只美股的真实复利成绩</h2>
+    <p class="article-meta">复利实例 · 美国市场</p>
+    <p>复利的好处人人都听过，但真金白银持有一只收息股20年，最后有多少？本文以2006年12月1日买入、持有至2026年11月30日的真实股价与派息记录，计算6只知名美国收息股的结果，其中包括一个失败例子。</p>
+    <h3>US$10,000变成多少？</h3>
+    <table class="data-table">
+      <tr><th>股票</th><th>只计股价</th><th>股价＋收取现金股息</th><th>股息再投资</th><th>年化回报</th></tr>
+      <tr><td>麦当劳（MCD）</td><td>US$66,200</td><td>US$79,600</td><td><strong>US$97,000</strong></td><td>12.0%</td></tr>
+      <tr><td>可口可乐（KO）</td><td>US$41,200</td><td>US$49,400</td><td><strong>US$62,700</strong></td><td>9.6%</td></tr>
+      <tr><td>强生（JNJ）</td><td>US$41,100</td><td>US$48,200</td><td><strong>US$61,500</strong></td><td>9.5%</td></tr>
+      <tr><td>宝洁（PG）</td><td>US$27,600</td><td>US$33,800</td><td><strong>US$41,100</strong></td><td>7.3%</td></tr>
+      <tr><td>百事（PEP）</td><td>US$22,900</td><td>US$30,300</td><td><strong>US$34,700</strong></td><td>6.4%</td></tr>
+      <tr><td>AT&amp;T（T）</td><td>US$9,000</td><td>US$16,200</td><td><strong>US$19,700</strong></td><td>3.5%</td></tr>
+      <tr><td>标普500 ETF（SPY）</td><td>US$52,300</td><td>US$56,900</td><td><strong>US$67,600</strong></td><td>10.0%</td></tr>
+    </table>
+    <p>股息已扣除香港投资者适用的30%美国预扣税，未计佣金及汇率。「年化回报」以股息再投资计算。SPY是追踪标普500指数的ETF，用作比较基准。AT&amp;T的计算假设2022年分拆所得的股份即时卖出并买回AT&amp;T。其他地区投资者的税率可能不同。</p>
+    <h3>复利的实际贡献</h3>
+    <p>以可口可乐为例，同一笔US$10,000，把股息当现金收起，20年后合共约US$49,400；把股息全部买回股票，则约US$62,700。投资者没有多付一分钱本金，差额全部来自「股息买股票、股票再派股息」。税后再投资也令持股数目增加约52%。</p>
+    <h3>另一种回报：成本息率</h3>
+    <p>成本息率＝现时每股年度股息÷当年买入价。公司持续提高派息，早年买入的投资者收息率便会越来越高（以下为税前）：</p>
+    <table class="data-table">
+      <tr><th>股票</th><th>2007年成本息率</th><th>2025年成本息率</th></tr>
+      <tr><td>麦当劳（MCD）</td><td>3.6%</td><td>17.0%</td></tr>
+      <tr><td>百事（PEP）</td><td>2.3%</td><td>9.1%</td></tr>
+      <tr><td>可口可乐（KO）</td><td>2.9%</td><td>8.8%</td></tr>
+      <tr><td>强生（JNJ）</td><td>2.5%</td><td>7.8%</td></tr>
+      <tr><td>宝洁（PG）</td><td>2.2%</td><td>6.7%</td></tr>
+    </table>
+    <p>值得留意的是，这些股票买入时息率只有约2%至4%，并不算高。长线收息的成果，主要来自股息增长，而非起步时的高息。</p>
+    <h3>失败例子：AT&amp;T</h3>
+    <p>AT&amp;T在2007年的息率约4.2%，是6只之中最高，看似最吸引，结果却最差。2022年分拆媒体业务后，公司把每股年度股息由2.08美元削至1.11美元。即使股息全部再投资，US$10,000在20年后也只有约US$19,700，年化约3.5%，远远落后大市。</p>
+    <h3>三个要诚实面对的事实</h3>
+    <ul>
+      <li><strong>多数未能跑赢指数。</strong>6只股票之中，只有麦当劳的税后再投资回报高于SPY（约US$67,600）。收息股的吸引力在于现金流，不代表回报必然更高。</li>
+      <li><strong>这些例子有「幸存者偏差」。</strong>我们今天才知道它们是赢家，2006年时并不知道。因此分散投资十分重要。</li>
+      <li><strong>过程并不平静。</strong>期间可口可乐股价曾由高位下跌约42%，宝洁约41%。中途离场，便得不到上表的结果。</li>
+    </ul>
+    <div class="warn-box"><p>以上为历史个案，只供教育用途，并非推荐买入任何股票。过往表现不代表将来回报。</p></div>
+    <div class="key-box"><p>长期复利的三个条件：股息能持续增长、把股息再投资，以及有足够时间。起步息率高低，反而不是最重要。</p></div>
+    <a href="#" class="back-top">↑ 返回目录</a>
+  </div>
+
+  <div class="article" id="cn-art12">
+    <div class="ac-num">文章十二</div>
+    <h2>港股收息20年实测：中电、电能、港铁、中移动、煤气</h2>
+    <p class="article-meta">复利实例 · 香港市场</p>
+    <p>不少香港投资者视公用股为「收息之选」。若在2006年12月1日各投入HK$100,000买入5只蓝筹股，一直持有至2026年11月30日，结果会是怎样？以下按真实股价与派息记录计算。</p>
+    <h3>HK$100,000变成多少？</h3>
+    <table class="data-table">
+      <tr><th>股票</th><th>只计股价</th><th>股价＋收取现金股息</th><th>股息再投资</th><th>年化回报</th></tr>
+      <tr><td>电能实业（0006）</td><td>HK$178,000</td><td>HK$369,800</td><td><strong>HK$594,600</strong></td><td>9.3%</td></tr>
+      <tr><td>中电控股（0002）</td><td>HK$156,300</td><td>HK$267,000</td><td><strong>HK$356,500</strong></td><td>6.6%</td></tr>
+      <tr><td>港铁公司（0066）</td><td>HK$165,500</td><td>HK$290,600</td><td><strong>HK$330,700</strong></td><td>6.2%</td></tr>
+      <tr><td>中国移动（0941）</td><td>HK$120,800</td><td>HK$233,800</td><td><strong>HK$320,200</strong></td><td>6.0%</td></tr>
+      <tr><td>香港中华煤气（0003）</td><td>HK$147,400</td><td>HK$244,900</td><td><strong>HK$259,700</strong></td><td>4.9%</td></tr>
+    </table>
+    <p>已计入特别股息及红股，未计佣金、印花税及任何适用税项。通过港股通投资的内地投资者须另计股息税。</p>
+    <h3>股息占了回报的大部分</h3>
+    <p>只看股价，中电20年只升约56%，表现平平。但期间收到的现金股息，已相当于原本投入本金的约111%，即单靠股息已经回本。若把股息再投资，总值约HK$356,500。评价收息股时只看股价，会严重低估实际回报。</p>
+    <h3>表现最好：电能实业</h3>
+    <p>电能实业的股息再投资回报最高，约HK$594,600，年化约9.3%。不过，其中有重要的一次性因素：2017至2018年间，公司合共派发每股18.5港元的特别股息，相当于2006年买入价的一半左右。这类派息不能假设会重现。</p>
+    <h3>表现最弱：煤气</h3>
+    <p>煤气股价由高位一度回落约68%，股息再投资的年化回报只有约4.9%。再投资比收现金只多约15个百分点，因为不少股息是在股价偏高时买回股票。这说明复利并非魔法：再投资的价格同样重要。</p>
+    <h3>成本息率的变化</h3>
+    <table class="data-table">
+      <tr><th>股票</th><th>2007年成本息率</th><th>2025年成本息率</th></tr>
+      <tr><td>电能实业（0006）</td><td>5.1%</td><td>7.8%</td></tr>
+      <tr><td>中电控股（0002）</td><td>4.9%</td><td>6.3%</td></tr>
+      <tr><td>港铁公司（0066）</td><td>2.2%</td><td>6.8%</td></tr>
+      <tr><td>中国移动（0941）</td><td>2.7%</td><td>8.2%</td></tr>
+      <tr><td>香港中华煤气（0003）</td><td>2.3%</td><td>7.1%</td></tr>
+    </table>
+    <p>港铁和煤气起步时息率只有约2%，但经过多年股息增长，成本息率已升至约7%。</p>
+    <h3>从数据学到什么？</h3>
+    <ul>
+      <li><strong>稳定不等于高增长。</strong>5只之中有4只年化回报约5%至7%，属稳健但不惊人。</li>
+      <li><strong>蓝筹一样会大跌。</strong>中移动股价由2007年高位计，最大跌幅约74%。</li>
+      <li><strong>不要只买一只。</strong>最好与最差的结果相差超过一倍，事前很难知道哪一只会胜出。</li>
+    </ul>
+    <div class="warn-box"><p>以上为历史个案，只供教育用途，并非推荐买入任何股票。样本只包括今天仍然上市的大型公司，存在幸存者偏差。过往表现不代表将来回报。</p></div>
+    <div class="key-box"><p>评估港股收息股，应看「总回报」而非股价。20年下来，股息及其再投资往往比股价升幅贡献更大。</p></div>
+    <a href="#" class="back-top">↑ 返回目录</a>
+  </div>
+
+  <div class="article" id="cn-art13">
+    <div class="ac-num">文章十三</div>
+    <h2>早10年开始投资差多远？复利与时间的真实威力</h2>
+    <p class="article-meta">复利效应 · 理财规划</p>
+    <p>复利最重要的材料不是本金，也不是选股眼光，而是时间。本文用每月HK$5,000的简单例子，说明早开始与晚开始的差距有多大。</p>
+    <h3>三位投资者，同一个目标</h3>
+    <p>假设三人均每月投资HK$5,000，年回报同为7%，股息全部再投资，并在65岁结算：</p>
+    <table class="data-table">
+      <tr><th>投资者</th><th>供款期</th><th>总供款</th><th>65岁时总值</th></tr>
+      <tr><td>小早</td><td>25至35岁，其后停止供款</td><td>HK$60万</td><td><strong>HK$651万</strong></td></tr>
+      <tr><td>小迟</td><td>35至65岁</td><td>HK$180万</td><td><strong>HK$585万</strong></td></tr>
+      <tr><td>小恒</td><td>25至65岁</td><td>HK$240万</td><td><strong>HK$1,236万</strong></td></tr>
+    </table>
+    <p>小早只供款10年，总供款是小迟的三分之一，最后金额反而更高。原因是这笔资金多了10年时间滚存。而一直坚持的小恒，结果约为小迟的两倍。</p>
+    <h3>72法则：多少年翻一倍？</h3>
+    <p>用72除以年回报率，就可粗略估算资金翻倍所需年数：</p>
+    <table class="data-table">
+      <tr><th>年回报</th><th>翻倍所需时间</th></tr>
+      <tr><td>4%</td><td>18年</td></tr>
+      <tr><td>6%</td><td>12年</td></tr>
+      <tr><td>8%</td><td>9年</td></tr>
+    </table>
+    <h3>每月HK$5,000可以累积多少？</h3>
+    <table class="data-table">
+      <tr><th>年期</th><th>总供款</th><th>年回报4%</th><th>年回报6%</th><th>年回报8%</th></tr>
+      <tr><td>10年</td><td>HK$60万</td><td>HK$73万</td><td>HK$81万</td><td>HK$90万</td></tr>
+      <tr><td>20年</td><td>HK$120万</td><td>HK$182万</td><td>HK$227万</td><td>HK$284万</td></tr>
+      <tr><td>30年</td><td>HK$180万</td><td>HK$343万</td><td>HK$487万</td><td>HK$704万</td></tr>
+    </table>
+    <p>留意后段的加速：以8%计算，第20至30年间增加的金额，比前20年累积的总值还要多。</p>
+    <h3>会侵蚀复利的三件事</h3>
+    <ul>
+      <li><strong>费用。</strong>HK$100万投资30年，年回报7%会变成约HK$761万；若每年多付1%费用，只剩约HK$574万。</li>
+      <li><strong>中途提取。</strong>取走的不只是当下的金额，还有它未来数十年的增长。</li>
+      <li><strong>通胀。</strong>以上均为名义金额，30年后的购买力会明显较低。</li>
+    </ul>
+    <h3>晚了开始怎么办？</h3>
+    <p>过去的时间无法追回，但仍可提高每月供款、降低费用，以及把收到的股息再投资。不应为了追回进度而追逐超高息股票，那往往是高息陷阱。</p>
+    <div class="warn-box"><p>以上为假设情境，采用固定回报率。实际回报每年波动，也可能出现亏损，不构成任何回报保证或投资建议。</p></div>
+    <div class="key-box"><p>开始得早，比投入得多更有效。第二好的时间，就是今天。</p></div>
+    <a href="#" class="back-top">↑ 返回目录</a>
+  </div>
+
   <div class="broker-section">
     <div style="font-size:15px;font-weight:700;color:#166534;margin-bottom:1rem">推荐交易平台</div>
     <div class="broker-card">
@@ -771,6 +1036,9 @@ a{color:#1D9E75;text-decoration:none}a:hover{text-decoration:underline}
     <a href="#en-art8" class="article-card"><div class="ac-num">Article 8</div><div class="ac-title">The Power of Dividend Reinvestment (DRIP)</div><div class="ac-desc">How $1M grows to $10M in 30 years — the compounding effect in numbers.</div></a>
     <a href="#en-art9" class="article-card"><div class="ac-num">Article 9</div><div class="ac-title">Dividend Tax Guide: HK, US, UK &amp; China Compared</div><div class="ac-desc">HK 0%, UK 0%, A-shares 10%, US 30% — the after-tax yield difference is larger than you think.</div></a>
     <a href="#en-art10" class="article-card"><div class="ac-num">Article 10</div><div class="ac-title">When to Sell a Dividend Stock: 4 Exit Signals</div><div class="ac-desc">Knowing when to sell is as important as knowing what to buy — master these four signals.</div></a>
+    <a href="#en-art11" class="article-card"><div class="ac-num">Article 11</div><div class="ac-title">20 Years of Dividend Compounding: 6 US Stocks</div><div class="ac-desc">Real prices and dividends for McDonald's, Coca-Cola, J&amp;J and others, with and without reinvestment.</div></a>
+    <a href="#en-art12" class="article-card"><div class="ac-num">Article 12</div><div class="ac-title">20 Years of Hong Kong Dividend Stocks: 5 Blue Chips</div><div class="ac-desc">What HK$100,000 in CLP, Power Assets, MTR and other blue chips became after 20 years.</div></a>
+    <a href="#en-art13" class="article-card"><div class="ac-num">Article 13</div><div class="ac-title">What Starting 10 Years Earlier Is Worth</div><div class="ac-desc">Ten years of contributions can beat thirty. A HK$5,000-a-month example shows why.</div></a>
   </div>
   <hr class="divider">
   <div class="article" id="en-art1">
@@ -965,12 +1233,13 @@ a{color:#1D9E75;text-decoration:none}a:hover{text-decoration:underline}
     <h3>The Numbers: $1M Portfolio at 8% Total Annual Return</h3>
     <p>Assume a dividend portfolio with a 5% yield and 3% annual price growth (8% total return):</p>
     <table class="data-table">
-      <tr><th>Period</th><th>Without DRIP (dividends as cash)</th><th>With DRIP (reinvested)</th><th>Difference</th></tr>
-      <tr><td>10 years</td><td>~$1.34M</td><td>~$2.16M</td><td>+$820k</td></tr>
-      <tr><td>20 years</td><td>~$1.81M</td><td>~$4.66M</td><td>+$2.85M</td></tr>
-      <tr><td>30 years</td><td>~$2.43M</td><td>~$10.06M</td><td>+$7.63M</td></tr>
+      <tr><th>Period</th><th>No DRIP: portfolio value</th><th>No DRIP: dividends collected</th><th>No DRIP: total</th><th>With DRIP (reinvested)</th><th>Difference</th></tr>
+      <tr><td>10 years</td><td>~$1.34M</td><td>~$0.57M</td><td>~$1.92M</td><td>~$2.16M</td><td>+$0.24M</td></tr>
+      <tr><td>20 years</td><td>~$1.81M</td><td>~$1.34M</td><td>~$3.15M</td><td>~$4.66M</td><td>+$1.51M</td></tr>
+      <tr><td>30 years</td><td>~$2.43M</td><td>~$2.38M</td><td>~$4.81M</td><td>~$10.06M</td><td>+$5.26M</td></tr>
     </table>
-    <p>The same $1M, 30 years later: the "cash-out" portfolio sits at ~$2.43M. The DRIP portfolio exceeds $10M — more than four times larger. The last decade of a 30-year plan contributes more wealth than the first two combined.</p>
+    <p>The same $1M, 30 years later: the "cash-out" portfolio is worth ~$2.43M and has paid out ~$2.38M in cash dividends, for a total of ~$4.81M. The DRIP portfolio exceeds $10M, about 2.1 times as much. The last decade of a 30-year plan contributes more wealth than the first two combined.</p>
+    <p>Note: assumes a 5% dividend each year on the value at the start of the year, with withdrawn dividends held as cash earning no interest, before taxes and trading costs. Figures are rounded. The 8% return is an assumption, not a guarantee.</p>
     <h3>Why Is Compounding So Powerful?</h3>
     <p>Each reinvested dividend buys more shares, which generate more dividends, which buy more shares still. The snowball grows faster as it gets larger. The key variable is time — the longer you compound, the more dramatic the effect becomes.</p>
     <h3>How to Implement DRIP in Practice</h3>
@@ -1042,6 +1311,134 @@ a{color:#1D9E75;text-decoration:none}a:hover{text-decoration:underline}
     <h3>What Should NOT Trigger a Sale</h3>
     <p><strong>Price decline alone is not a sell signal.</strong> If a company's dividend is intact and financial fundamentals remain healthy, a falling share price means the same dividend now represents a higher yield — potentially a buying opportunity, not a reason to exit. The income investor's greatest structural advantage is the ability to hold through market downturns without needing to sell.</p>
     <div class="key-box"><p>Buying is the beginning; selling is what determines your actual outcome. Master these four signals and you can enjoy steady dividend income while identifying and exiting deteriorating holdings before the damage becomes irreversible.</p></div>
+    <a href="#" class="back-top">↑ Back to top</a>
+  </div>
+
+  <div class="article" id="en-art11">
+    <div class="ac-num">Article 11</div>
+    <h2>What 20 Years of Dividend Compounding Really Earned: 6 US Stocks</h2>
+    <p class="article-meta">Compounding Case Study · US Market</p>
+    <p>What does holding a dividend stock for 20 years actually earn? We used real price and dividend records for six well-known US stocks, bought on 1 December 2006 and held to 30 November 2026. One of them is a failure.</p>
+    <h3>What US$10,000 Became</h3>
+    <table class="data-table">
+      <tr><th>Stock</th><th>Price only</th><th>Price + cash dividends</th><th>Dividends reinvested</th><th>Annualised return</th></tr>
+      <tr><td>McDonald's (MCD)</td><td>US$66,200</td><td>US$79,600</td><td><strong>US$97,000</strong></td><td>12.0%</td></tr>
+      <tr><td>Coca-Cola (KO)</td><td>US$41,200</td><td>US$49,400</td><td><strong>US$62,700</strong></td><td>9.6%</td></tr>
+      <tr><td>Johnson &amp; Johnson (JNJ)</td><td>US$41,100</td><td>US$48,200</td><td><strong>US$61,500</strong></td><td>9.5%</td></tr>
+      <tr><td>Procter &amp; Gamble (PG)</td><td>US$27,600</td><td>US$33,800</td><td><strong>US$41,100</strong></td><td>7.3%</td></tr>
+      <tr><td>PepsiCo (PEP)</td><td>US$22,900</td><td>US$30,300</td><td><strong>US$34,700</strong></td><td>6.4%</td></tr>
+      <tr><td>AT&amp;T (T)</td><td>US$9,000</td><td>US$16,200</td><td><strong>US$19,700</strong></td><td>3.5%</td></tr>
+      <tr><td>S&amp;P 500 ETF (SPY)</td><td>US$52,300</td><td>US$56,900</td><td><strong>US$67,600</strong></td><td>10.0%</td></tr>
+    </table>
+    <p>Dividends are shown after the 30% US withholding tax that applies to Hong Kong investors; your rate may differ. Commissions and currency moves are excluded. Annualised returns assume reinvestment. SPY, an S&amp;P 500 ETF, is the benchmark. The AT&amp;T figures assume shares received in the 2022 spin-off were sold at once and put back into AT&amp;T.</p>
+    <h3>What Compounding Added</h3>
+    <p>Take Coca-Cola. Keeping the dividends as cash turned US$10,000 into about US$49,400. Reinvesting them produced about US$62,700, with no extra money from the investor. The gap comes entirely from dividends buying shares that then paid their own dividends. Even after tax, the share count grew by about 52%.</p>
+    <h3>Yield on Cost</h3>
+    <p>Yield on cost is the current annual dividend divided by your original purchase price. When a company keeps raising its dividend, early buyers earn a rising yield (figures before tax):</p>
+    <table class="data-table">
+      <tr><th>Stock</th><th>Yield on cost, 2007</th><th>Yield on cost, 2025</th></tr>
+      <tr><td>McDonald's (MCD)</td><td>3.6%</td><td>17.0%</td></tr>
+      <tr><td>PepsiCo (PEP)</td><td>2.3%</td><td>9.1%</td></tr>
+      <tr><td>Coca-Cola (KO)</td><td>2.9%</td><td>8.8%</td></tr>
+      <tr><td>Johnson &amp; Johnson (JNJ)</td><td>2.5%</td><td>7.8%</td></tr>
+      <tr><td>Procter &amp; Gamble (PG)</td><td>2.2%</td><td>6.7%</td></tr>
+    </table>
+    <p>These stocks yielded only about 2% to 4% at the start. The long-term income came mainly from dividend growth, not from a high starting yield.</p>
+    <h3>The Failure: AT&amp;T</h3>
+    <p>AT&amp;T had the highest 2007 yield of the six, about 4.2%, and the worst result. After spinning off its media business in 2022, it cut the annual dividend from $2.08 to $1.11 a share. Even with every dividend reinvested, US$10,000 grew to only about US$19,700, or 3.5% a year, far behind the market.</p>
+    <h3>Three Caveats</h3>
+    <ul>
+      <li><strong>Most did not beat the index.</strong> Only McDonald's beat SPY (about US$67,600) after tax with dividends reinvested. Dividend stocks offer cash flow, not guaranteed outperformance.</li>
+      <li><strong>There is survivorship bias.</strong> We know today which companies did well. Nobody knew in 2006, which is why diversification matters.</li>
+      <li><strong>The ride was rough.</strong> Coca-Cola's share price fell about 42% from its peak at one point, and P&amp;G's about 41%. Investors who sold along the way did not earn the returns above.</li>
+    </ul>
+    <div class="warn-box"><p>These are historical case studies for education, not recommendations to buy any stock. Past performance does not predict future returns.</p></div>
+    <div class="key-box"><p>Long-term compounding needs three things: a dividend that keeps growing, reinvestment, and time. A high starting yield matters less than most investors think.</p></div>
+    <a href="#" class="back-top">↑ Back to top</a>
+  </div>
+
+  <div class="article" id="en-art12">
+    <div class="ac-num">Article 12</div>
+    <h2>20 Years of Hong Kong Dividend Stocks: CLP, Power Assets, MTR and More</h2>
+    <p class="article-meta">Compounding Case Study · Hong Kong Market</p>
+    <p>Hong Kong investors often treat utilities as the default income holding. What if you had put HK$100,000 into each of five blue chips on 1 December 2006 and held to 30 November 2026? These results use real price and dividend records.</p>
+    <h3>What HK$100,000 Became</h3>
+    <table class="data-table">
+      <tr><th>Stock</th><th>Price only</th><th>Price + cash dividends</th><th>Dividends reinvested</th><th>Annualised return</th></tr>
+      <tr><td>Power Assets (0006)</td><td>HK$178,000</td><td>HK$369,800</td><td><strong>HK$594,600</strong></td><td>9.3%</td></tr>
+      <tr><td>CLP Holdings (0002)</td><td>HK$156,300</td><td>HK$267,000</td><td><strong>HK$356,500</strong></td><td>6.6%</td></tr>
+      <tr><td>MTR Corporation (0066)</td><td>HK$165,500</td><td>HK$290,600</td><td><strong>HK$330,700</strong></td><td>6.2%</td></tr>
+      <tr><td>China Mobile (0941)</td><td>HK$120,800</td><td>HK$233,800</td><td><strong>HK$320,200</strong></td><td>6.0%</td></tr>
+      <tr><td>HK &amp; China Gas (0003)</td><td>HK$147,400</td><td>HK$244,900</td><td><strong>HK$259,700</strong></td><td>4.9%</td></tr>
+    </table>
+    <p>Special dividends and bonus shares are included. Commissions, stamp duty and any applicable taxes are not.</p>
+    <h3>Dividends Did Most of the Work</h3>
+    <p>On price alone, CLP rose only about 56% in 20 years. But the cash dividends it paid equalled about 111% of the original investment, so dividends alone returned the full outlay. With reinvestment the total was about HK$356,500. Judging an income stock by its price chart badly understates the return.</p>
+    <h3>The Best Result: Power Assets</h3>
+    <p>Power Assets led with about HK$594,600 after reinvestment, or 9.3% a year. Much of that came from one-off payments: special dividends totalling HK$18.50 a share in 2017 and 2018, about half the 2006 purchase price. Investors should not assume a repeat.</p>
+    <h3>The Weakest: HK &amp; China Gas</h3>
+    <p>The share price fell about 68% from its peak at one point, and reinvested returns came to just 4.9% a year. Reinvesting added only about 15 percentage points over taking cash, because many dividends bought shares at high prices. Compounding is not magic: the price you reinvest at matters.</p>
+    <h3>How Yield on Cost Changed</h3>
+    <table class="data-table">
+      <tr><th>Stock</th><th>Yield on cost, 2007</th><th>Yield on cost, 2025</th></tr>
+      <tr><td>Power Assets (0006)</td><td>5.1%</td><td>7.8%</td></tr>
+      <tr><td>CLP Holdings (0002)</td><td>4.9%</td><td>6.3%</td></tr>
+      <tr><td>MTR Corporation (0066)</td><td>2.2%</td><td>6.8%</td></tr>
+      <tr><td>China Mobile (0941)</td><td>2.7%</td><td>8.2%</td></tr>
+      <tr><td>HK &amp; China Gas (0003)</td><td>2.3%</td><td>7.1%</td></tr>
+    </table>
+    <p>MTR and HK &amp; China Gas yielded only about 2% at the start. Years of dividend growth lifted their yield on cost to about 7%.</p>
+    <h3>What the Data Shows</h3>
+    <ul>
+      <li><strong>Stable does not mean fast-growing.</strong> Four of the five returned roughly 5% to 7% a year.</li>
+      <li><strong>Blue chips can fall hard.</strong> China Mobile's share price dropped as much as 74% from its 2007 peak.</li>
+      <li><strong>Do not rely on one stock.</strong> The best result was more than double the worst, and nobody could be sure of the winner in advance.</li>
+    </ul>
+    <div class="warn-box"><p>These are historical case studies for education, not recommendations to buy any stock. The sample contains only large companies that are still listed, so it carries survivorship bias. Past performance does not predict future returns.</p></div>
+    <div class="key-box"><p>Judge Hong Kong income stocks on total return, not price. Over 20 years, dividends and their reinvestment often contributed more than share price gains.</p></div>
+    <a href="#" class="back-top">↑ Back to top</a>
+  </div>
+
+  <div class="article" id="en-art13">
+    <div class="ac-num">Article 13</div>
+    <h2>Start Investing 10 Years Earlier: What Time Does to Compounding</h2>
+    <p class="article-meta">Compounding · Financial Planning</p>
+    <p>The most important ingredient in compounding is time, ahead of capital or stock-picking skill. This example uses HK$5,000 a month to show how much an early start is worth.</p>
+    <h3>Three Investors, One Goal</h3>
+    <p>All three invest HK$5,000 a month, earn 7% a year, reinvest every dividend and stop at age 65:</p>
+    <table class="data-table">
+      <tr><th>Investor</th><th>Contributes</th><th>Total paid in</th><th>Value at 65</th></tr>
+      <tr><td>Early</td><td>Age 25 to 35, then stops</td><td>HK$0.60M</td><td><strong>HK$6.51M</strong></td></tr>
+      <tr><td>Late</td><td>Age 35 to 65</td><td>HK$1.80M</td><td><strong>HK$5.85M</strong></td></tr>
+      <tr><td>Steady</td><td>Age 25 to 65</td><td>HK$2.40M</td><td><strong>HK$12.36M</strong></td></tr>
+    </table>
+    <p>Early paid in a third as much as Late and still finished with more, because the money had ten extra years to grow. Steady, who never stopped, ended with about twice as much as Late.</p>
+    <h3>The Rule of 72</h3>
+    <p>Divide 72 by the annual return to estimate how long money takes to double:</p>
+    <table class="data-table">
+      <tr><th>Annual return</th><th>Time to double</th></tr>
+      <tr><td>4%</td><td>18 years</td></tr>
+      <tr><td>6%</td><td>12 years</td></tr>
+      <tr><td>8%</td><td>9 years</td></tr>
+    </table>
+    <h3>What HK$5,000 a Month Builds</h3>
+    <table class="data-table">
+      <tr><th>Period</th><th>Total paid in</th><th>4% a year</th><th>6% a year</th><th>8% a year</th></tr>
+      <tr><td>10 years</td><td>HK$0.60M</td><td>HK$0.73M</td><td>HK$0.81M</td><td>HK$0.90M</td></tr>
+      <tr><td>20 years</td><td>HK$1.20M</td><td>HK$1.82M</td><td>HK$2.27M</td><td>HK$2.84M</td></tr>
+      <tr><td>30 years</td><td>HK$1.80M</td><td>HK$3.43M</td><td>HK$4.87M</td><td>HK$7.04M</td></tr>
+    </table>
+    <p>Growth speeds up late. At 8%, the amount added between years 20 and 30 is larger than everything accumulated in the first 20 years.</p>
+    <h3>Three Things That Erode Compounding</h3>
+    <ul>
+      <li><strong>Fees.</strong> HK$1M invested for 30 years at 7% becomes about HK$7.61M. Lose 1% a year to fees and it is only about HK$5.74M.</li>
+      <li><strong>Early withdrawals.</strong> You lose the amount you take out and the decades of growth it would have earned.</li>
+      <li><strong>Inflation.</strong> These are nominal figures. Their purchasing power in 30 years will be noticeably lower.</li>
+    </ul>
+    <h3>What If You Are Starting Late?</h3>
+    <p>You cannot recover lost time, but you can contribute more, cut fees and reinvest your dividends. Do not chase extreme yields to catch up, as they are often dividend traps.</p>
+    <div class="warn-box"><p>These are hypothetical scenarios with a fixed return. Real returns vary each year and can be negative. Nothing here is a guarantee or investment advice.</p></div>
+    <div class="key-box"><p>Starting early does more than contributing more. If you did not start ten years ago, the next best time is today.</p></div>
     <a href="#" class="back-top">↑ Back to top</a>
   </div>
 

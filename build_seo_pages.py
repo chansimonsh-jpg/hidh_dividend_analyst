@@ -1,7 +1,7 @@
 """
 build_seo_pages.py — 部署前生成 SEO 頁面（喺 Pages staging folder 入面）
 
-articles.html 係「原稿」：10 篇文章 × 3 種語言全部寫喺一個檔，改文章照舊改佢。
+articles.html 係「原稿」：13 篇文章 × 3 種語言全部寫喺一個檔，改文章照舊改佢。
 部署時呢個 script 會：
   1. 將每篇文章拆成獨立頁面  /articles/{zh-hk,zh-cn,en}/<slug>.html
      （各自有 <title>、description、canonical、hreflang、JSON-LD、AdSense）
@@ -22,7 +22,7 @@ from datetime import datetime, timezone
 BASE_URL = "https://prosynchk.com"
 SITE_NAME = "HiDH Dividend Analyst"
 
-# 文章次序要同 articles.html 一致（文章一 … 文章十）
+# 文章次序要同 articles.html 一致（文章一 … 文章十三）
 SLUGS = [
     "dividend-yield-trap",
     "hk-high-dividend-stocks-guide",
@@ -34,6 +34,9 @@ SLUGS = [
     "dividend-reinvestment-compounding",
     "dividend-tax-guide",
     "when-to-sell-dividend-stocks",
+    "20-year-dividend-compounding-us-stocks",
+    "20-year-dividend-compounding-hk-stocks",
+    "start-investing-early-compounding",
 ]
 
 LANGS = ["zh-hk", "zh-cn", "en"]
