@@ -1356,7 +1356,7 @@
     {
       "date": "2026-11-21",
       "price": 43.47,
-      "end_date": null
+      "end_date": "2026-12-29"
     }
   ],
   "avoid:UK:BARC.L": [
@@ -3174,6 +3174,13 @@
       "date": "2026-12-23",
       "price": 0.99,
       "end_date": "2026-12-24"
+    }
+  ],
+  "avoid:UK:BT-A.L": [
+    {
+      "date": "2026-12-29",
+      "price": 2.23,
+      "end_date": null
     }
   ]
 }
