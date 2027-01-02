@@ -628,6 +628,11 @@
       "date": "2026-12-25",
       "price": 80.22,
       "end_date": "2026-12-26"
+    },
+    {
+      "date": "2027-01-02",
+      "price": 78.56,
+      "end_date": null
     }
   ],
   "avoid:US:WELL": [
@@ -664,7 +669,7 @@
     {
       "date": "2026-12-12",
       "price": 251.32,
-      "end_date": null
+      "end_date": "2027-01-02"
     }
   ],
   "avoid:US:SPG": [
@@ -2034,6 +2039,11 @@
       "date": "2026-07-15",
       "price": 16.11,
       "end_date": "2026-07-16"
+    },
+    {
+      "date": "2027-01-02",
+      "price": 15.98,
+      "end_date": null
     }
   ],
   "pick:US:BF-B": [
